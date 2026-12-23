@@ -1,10 +1,11 @@
 {
- "prochaineSortie": "2026-12-23 20:00",
- "misAJour": "2026-12-23T15:12:36.271Z",
+ "prochaineSortie": "2026-12-23T19:00:00Z",
+ "misAJour": "2026-12-23T15:26:27.607Z",
  "mention": "Football data provided by the Football-Data.org API",
  "jours": [
   {
    "date": "2026-12-23",
+   "visible": "2026-12-22T19:00:00Z",
    "matchs": [
     {
      "id": "apif-1660710",
@@ -230,12 +231,12 @@
       }
      },
      "resultat": null,
+     "source": "marche",
      "hype": 51,
      "pourquoi": {
       "competition": 28,
       "clubs": 23
      },
-     "source": "marche",
      "heure": "01:30"
     },
     {
@@ -1042,6 +1043,38 @@
    },
    "basket-519951": {
     "essai": 1798038756271
+   },
+   "basket-519944": {
+    "cotes": {
+     "vainqueur": {
+      "1": 4.89,
+      "2": 1.17
+     },
+     "ecart": {
+      "1:1-5": 9.98,
+      "2:1-5": 6.98,
+      "1:6-10": 18.32,
+      "2:6-10": 6.39,
+      "1:11+": 20.07,
+      "2:11+": 1.81
+     }
+    },
+    "source": "marche"
+   },
+   "basket-519945": {
+    "essai": 1798039587607
+   },
+   "basket-519943": {
+    "essai": 1798039587607
+   },
+   "basket-519946": {
+    "essai": 1798039587607
+   },
+   "basket-519948": {
+    "essai": 1798039587607
+   },
+   "basket-519953": {
+    "essai": 1798039587607
    }
   }
  }
