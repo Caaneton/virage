@@ -1,0 +1,1048 @@
+{
+ "prochaineSortie": "2026-12-23 20:00",
+ "misAJour": "2026-12-23T15:12:36.271Z",
+ "mention": "Football data provided by the Football-Data.org API",
+ "jours": [
+  {
+   "date": "2026-12-23",
+   "matchs": [
+    {
+     "id": "apif-1660710",
+     "sport": "foot",
+     "code": "APIF",
+     "competition": "Supercoupe saoudienne",
+     "points": 25,
+     "debut": "2026-12-23T16:00:00Z",
+     "etat": "prevu",
+     "domicile": {
+      "nom": "Al-Ahli Jeddah",
+      "cle": "al-ahli jeddah"
+     },
+     "exterieur": {
+      "nom": "Al-Nassr",
+      "cle": "al-nassr"
+     },
+     "enjeu": true,
+     "cotes": {
+      "vainqueur": {
+       "1": 2.84,
+       "2": 2.3,
+       "N": 3.68
+      },
+      "deuxMarquent": {
+       "oui": 1.76,
+       "non": 2.04
+      },
+      "score": {
+       "0-0": 13.38,
+       "0-1": 9.55,
+       "0-2": 13.65,
+       "0-3": 29.25,
+       "0-4": 83.56,
+       "0-5": 100,
+       "1-0": 10.7,
+       "1-1": 7.64,
+       "1-2": 10.92,
+       "1-3": 23.4,
+       "1-4": 66.85,
+       "1-5": 100,
+       "2-0": 17.12,
+       "2-1": 12.23,
+       "2-2": 17.47,
+       "2-3": 37.44,
+       "2-4": 100,
+       "2-5": 100,
+       "3-0": 41.09,
+       "3-1": 29.35,
+       "3-2": 41.93,
+       "3-3": 89.85,
+       "3-4": 100,
+       "3-5": 100,
+       "4-0": 100,
+       "4-1": 93.92,
+       "4-2": 100,
+       "4-3": 100,
+       "4-4": 100,
+       "4-5": 100,
+       "5-0": 100,
+       "5-1": 100,
+       "5-2": 100,
+       "5-3": 100,
+       "5-4": 100,
+       "5-5": 100
+      }
+     },
+     "resultat": null,
+     "source": "marche",
+     "hype": 58,
+     "pourquoi": {
+      "competition": 25,
+      "clubs": 13,
+      "enjeu": 10,
+      "serre": 10
+     },
+     "heure": "17:00"
+    },
+    {
+     "id": "apif-1593376",
+     "sport": "foot",
+     "code": "APIF",
+     "competition": "Championnat grec",
+     "points": 18,
+     "debut": "2026-12-23T18:00:00Z",
+     "etat": "prevu",
+     "domicile": {
+      "nom": "Olympiakos Piraeus",
+      "cle": "olympiakos piraeus"
+     },
+     "exterieur": {
+      "nom": "AEK Athens FC",
+      "cle": "aek athens fc"
+     },
+     "enjeu": false,
+     "cotes": {
+      "vainqueur": {
+       "1": 1.91,
+       "2": 3.96,
+       "N": 3.53
+      },
+      "deuxMarquent": {
+       "oui": 1.98,
+       "non": 1.8
+      },
+      "score": {
+       "0-0": 10.95,
+       "0-1": 11.53,
+       "0-2": 24.27,
+       "0-3": 76.64,
+       "0-4": 100,
+       "0-5": 100,
+       "1-0": 7.3,
+       "1-1": 7.68,
+       "1-2": 16.18,
+       "1-3": 51.09,
+       "1-4": 100,
+       "1-5": 100,
+       "2-0": 9.73,
+       "2-1": 10.25,
+       "2-2": 21.57,
+       "2-3": 68.12,
+       "2-4": 100,
+       "2-5": 100,
+       "3-0": 19.47,
+       "3-1": 20.49,
+       "3-2": 43.14,
+       "3-3": 100,
+       "3-4": 100,
+       "3-5": 100,
+       "4-0": 51.92,
+       "4-1": 54.65,
+       "4-2": 100,
+       "4-3": 100,
+       "4-4": 100,
+       "4-5": 100,
+       "5-0": 100,
+       "5-1": 100,
+       "5-2": 100,
+       "5-3": 100,
+       "5-4": 100,
+       "5-5": 100
+      }
+     },
+     "resultat": null,
+     "source": "marche",
+     "hype": 61,
+     "pourquoi": {
+      "competition": 18,
+      "clubs": 18,
+      "rivalite": 25
+     },
+     "heure": "19:00"
+    },
+    {
+     "id": "basket-519943",
+     "sport": "basket",
+     "code": "NBA",
+     "competition": "NBA",
+     "points": 28,
+     "debut": "2026-12-24T00:30:00Z",
+     "etat": "prevu",
+     "domicile": {
+      "nom": "Celtics",
+      "cle": "boston celtics"
+     },
+     "exterieur": {
+      "nom": "Trail Blazers",
+      "cle": "portland trail blazers"
+     },
+     "enjeu": false,
+     "cotes": {
+      "vainqueur": {
+       "1": 1.33,
+       "2": 3.25
+      },
+      "ecart": {
+       "1:1-5": 5.98,
+       "2:1-5": 7.51,
+       "1:6-10": 6.21,
+       "2:6-10": 12.15,
+       "1:11+": 2.37,
+       "2:11+": 10.87
+      }
+     },
+     "resultat": null,
+     "hype": 48,
+     "pourquoi": {
+      "competition": 28,
+      "clubs": 20
+     },
+     "heure": "01:30"
+    },
+    {
+     "id": "basket-519944",
+     "sport": "basket",
+     "code": "NBA",
+     "competition": "NBA",
+     "points": 28,
+     "debut": "2026-12-24T00:30:00Z",
+     "etat": "prevu",
+     "domicile": {
+      "nom": "Nets",
+      "cle": "brooklyn nets"
+     },
+     "exterieur": {
+      "nom": "Spurs",
+      "cle": "san antonio spurs"
+     },
+     "enjeu": false,
+     "cotes": {
+      "vainqueur": {
+       "1": 4.89,
+       "2": 1.17
+      },
+      "ecart": {
+       "1:1-5": 9.98,
+       "2:1-5": 6.98,
+       "1:6-10": 18.32,
+       "2:6-10": 6.39,
+       "1:11+": 20.07,
+       "2:11+": 1.81
+      }
+     },
+     "resultat": null,
+     "hype": 51,
+     "pourquoi": {
+      "competition": 28,
+      "clubs": 23
+     },
+     "source": "marche",
+     "heure": "01:30"
+    },
+    {
+     "id": "basket-519945",
+     "sport": "basket",
+     "code": "NBA",
+     "competition": "NBA",
+     "points": 28,
+     "debut": "2026-12-24T00:30:00Z",
+     "etat": "prevu",
+     "domicile": {
+      "nom": "Heat",
+      "cle": "miami heat"
+     },
+     "exterieur": {
+      "nom": "Bulls",
+      "cle": "chicago bulls"
+     },
+     "enjeu": false,
+     "cotes": {
+      "vainqueur": {
+       "1": 1.4,
+       "2": 2.93
+      },
+      "ecart": {
+       "1:1-5": 5.82,
+       "2:1-5": 7.04,
+       "1:6-10": 6.27,
+       "2:6-10": 10.97,
+       "1:11+": 2.6,
+       "2:11+": 9.22
+      }
+     },
+     "resultat": null,
+     "hype": 51,
+     "pourquoi": {
+      "competition": 28,
+      "clubs": 23
+     },
+     "heure": "01:30"
+    },
+    {
+     "id": "basket-519947",
+     "sport": "basket",
+     "code": "NBA",
+     "competition": "NBA",
+     "points": 28,
+     "debut": "2026-12-24T00:30:00Z",
+     "etat": "prevu",
+     "domicile": {
+      "nom": "76ers",
+      "cle": "philadelphia 76ers"
+     },
+     "exterieur": {
+      "nom": "Rockets",
+      "cle": "houston rockets"
+     },
+     "enjeu": false,
+     "cotes": {
+      "vainqueur": {
+       "1": 2.48,
+       "2": 1.53
+      },
+      "ecart": {
+       "1:1-5": 6.42,
+       "2:1-5": 5.67,
+       "1:6-10": 9.39,
+       "2:6-10": 6.5,
+       "1:11+": 7.08,
+       "2:11+": 3.08
+      }
+     },
+     "resultat": null,
+     "hype": 52,
+     "pourquoi": {
+      "competition": 28,
+      "clubs": 24
+     },
+     "heure": "01:30"
+    },
+    {
+     "id": "basket-519950",
+     "sport": "basket",
+     "code": "NBA",
+     "competition": "NBA",
+     "points": 28,
+     "debut": "2026-12-24T01:00:00Z",
+     "etat": "prevu",
+     "domicile": {
+      "nom": "Bucks",
+      "cle": "milwaukee bucks"
+     },
+     "exterieur": {
+      "nom": "Timberwolves",
+      "cle": "minnesota timberwolves"
+     },
+     "enjeu": false,
+     "cotes": {
+      "vainqueur": {
+       "1": 3.45,
+       "2": 1.3
+      },
+      "ecart": {
+       "1:1-5": 7.8,
+       "2:1-5": 6.08,
+       "1:6-10": 12.86,
+       "2:6-10": 6.2,
+       "1:11+": 11.89,
+       "2:11+": 2.26
+      }
+     },
+     "resultat": null,
+     "hype": 53,
+     "pourquoi": {
+      "competition": 28,
+      "clubs": 25
+     },
+     "heure": "02:00"
+    },
+    {
+     "id": "basket-519952",
+     "sport": "basket",
+     "code": "NBA",
+     "competition": "NBA",
+     "points": 28,
+     "debut": "2026-12-24T03:00:00Z",
+     "etat": "prevu",
+     "domicile": {
+      "nom": "Lakers",
+      "cle": "los angeles lakers"
+     },
+     "exterieur": {
+      "nom": "Nuggets",
+      "cle": "denver nuggets"
+     },
+     "enjeu": false,
+     "cotes": {
+      "vainqueur": {
+       "1": 1.41,
+       "2": 2.86
+      },
+      "ecart": {
+       "1:1-5": 5.79,
+       "2:1-5": 6.94,
+       "1:6-10": 6.29,
+       "2:6-10": 10.73,
+       "1:11+": 2.65,
+       "2:11+": 8.9
+      }
+     },
+     "resultat": null,
+     "hype": 63,
+     "pourquoi": {
+      "competition": 28,
+      "clubs": 35
+     },
+     "heure": "04:00"
+    },
+    {
+     "id": "basket-519953",
+     "sport": "basket",
+     "code": "NBA",
+     "competition": "NBA",
+     "points": 28,
+     "debut": "2026-12-24T03:00:00Z",
+     "etat": "prevu",
+     "domicile": {
+      "nom": "Kings",
+      "cle": "sacramento kings"
+     },
+     "exterieur": {
+      "nom": "Mavericks",
+      "cle": "dallas mavericks"
+     },
+     "enjeu": false,
+     "cotes": {
+      "vainqueur": {
+       "1": 3.14,
+       "2": 1.35
+      },
+      "ecart": {
+       "1:1-5": 7.34,
+       "2:1-5": 5.92,
+       "1:6-10": 11.73,
+       "2:6-10": 6.22,
+       "1:11+": 10.28,
+       "2:11+": 2.44
+      }
+     },
+     "resultat": null,
+     "hype": 45,
+     "pourquoi": {
+      "competition": 28,
+      "clubs": 17
+     },
+     "heure": "04:00"
+    },
+    {
+     "id": "basket-519954",
+     "sport": "basket",
+     "code": "NBA",
+     "competition": "NBA",
+     "points": 28,
+     "debut": "2026-12-24T03:30:00Z",
+     "etat": "prevu",
+     "domicile": {
+      "nom": "Clippers",
+      "cle": "los angeles clippers"
+     },
+     "exterieur": {
+      "nom": "Warriors",
+      "cle": "golden state warriors"
+     },
+     "enjeu": false,
+     "cotes": {
+      "vainqueur": {
+       "1": 1.92,
+       "2": 1.86
+      },
+      "ecart": {
+       "1:1-5": 5.79,
+       "2:1-5": 5.74,
+       "1:6-10": 7.57,
+       "2:6-10": 7.38,
+       "1:11+": 4.64,
+       "2:11+": 4.38
+      }
+     },
+     "resultat": null,
+     "hype": 67,
+     "pourquoi": {
+      "competition": 28,
+      "clubs": 29,
+      "serre": 10
+     },
+     "heure": "04:30"
+    }
+   ]
+  }
+ ],
+ "niveaux": {
+  "eq": {
+   "Euroligue|besiktas": [
+    -2.69,
+    1
+   ],
+   "Euroligue|fenerbahce": [
+    2.69,
+    1
+   ],
+   "Euroligue|hapoel tel aviv": [
+    1.06,
+    1
+   ],
+   "Euroligue|partizan mozzart bet": [
+    -1.06,
+    1
+   ],
+   "Euroligue|lyon-villeurbanne": [
+    -1.31,
+    1
+   ],
+   "Euroligue|barcelona": [
+    1.31,
+    1
+   ],
+   "Euroligue|bayern": [
+    -3.19,
+    1
+   ],
+   "Euroligue|olympiacos": [
+    3.19,
+    1
+   ],
+   "Euroligue|virtus bologna": [
+    0.69,
+    1
+   ],
+   "Euroligue|real madrid": [
+    -0.69,
+    1
+   ],
+   "NHL|columbus blue jackets": [
+    0.09,
+    1
+   ],
+   "NHL|montreal canadiens": [
+    -0.09,
+    1
+   ],
+   "NHL|new york islanders": [
+    0.34,
+    1
+   ],
+   "NHL|boston bruins": [
+    -0.34,
+    1
+   ],
+   "NHL|new york rangers": [
+    0.09,
+    1
+   ],
+   "NHL|new jersey devils": [
+    -0.09,
+    1
+   ],
+   "NHL|pittsburgh penguins": [
+    -0.16,
+    1
+   ],
+   "NHL|buffalo sabres": [
+    0.16,
+    1
+   ],
+   "NHL|tampa bay lightning": [
+    -0.16,
+    1
+   ],
+   "NHL|st. louis blues": [
+    0.16,
+    1
+   ],
+   "NHL|detroit red wings": [
+    0.34,
+    1
+   ],
+   "NHL|toronto maple leafs": [
+    -0.34,
+    1
+   ],
+   "NHL|nashville predators": [
+    -0.16,
+    1
+   ],
+   "NHL|winnipeg jets": [
+    0.16,
+    1
+   ],
+   "NHL|dallas stars": [
+    0.34,
+    1
+   ],
+   "NHL|calgary flames": [
+    -0.34,
+    1
+   ],
+   "NHL|minnesota wild": [
+    -0.78,
+    1
+   ],
+   "NHL|los angeles kings": [
+    0.78,
+    1
+   ],
+   "NHL|anaheim ducks": [
+    0.22,
+    1
+   ],
+   "NHL|vegas golden knights": [
+    -0.22,
+    1
+   ],
+   "NHL|seattle kraken": [
+    -0.41,
+    1
+   ],
+   "NHL|san jose sharks": [
+    0.41,
+    1
+   ],
+   "Euroligue|dubai": [
+    0,
+    0
+   ],
+   "Euroligue|panathinaikos": [
+    0,
+    0
+   ],
+   "Euroligue|zalgiris kaunas": [
+    0,
+    0
+   ],
+   "Euroligue|valencia": [
+    0,
+    0
+   ],
+   "Euroligue|crvena zvezda meridianbet": [
+    0,
+    0
+   ],
+   "Euroligue|baskonia": [
+    0,
+    0
+   ],
+   "Euroligue|maccabi tel aviv": [
+    0,
+    0
+   ],
+   "Euroligue|anadolu efes": [
+    0,
+    0
+   ],
+   "Euroligue|olimpia milano": [
+    0,
+    0
+   ],
+   "Euroligue|paris": [
+    0,
+    0
+   ],
+   "NBA|chicago bulls": [
+    0.86,
+    21
+   ],
+   "NBA|philadelphia 76ers": [
+    -1.39,
+    19
+   ],
+   "NBA|detroit pistons": [
+    1.13,
+    21
+   ],
+   "NBA|los angeles lakers": [
+    3.25,
+    19
+   ],
+   "NBA|minnesota timberwolves": [
+    3.59,
+    20
+   ],
+   "NBA|utah jazz": [
+    -2.53,
+    21
+   ],
+   "NBA|dallas mavericks": [
+    1.97,
+    19
+   ],
+   "NBA|brooklyn nets": [
+    -3.25,
+    20
+   ],
+   "NBA|milwaukee bucks": [
+    -6.72,
+    22
+   ],
+   "NBA|boston celtics": [
+    6.41,
+    21
+   ],
+   "NBA|los angeles clippers": [
+    -4.69,
+    20
+   ],
+   "NBA|new orleans pelicans": [
+    -7.66,
+    22
+   ],
+   "NBA|sacramento kings": [
+    -7.31,
+    19
+   ],
+   "NBA|miami heat": [
+    4.34,
+    20
+   ],
+   "NBA|atlanta hawks": [
+    1.05,
+    17
+   ],
+   "NBA|charlotte hornets": [
+    -0.24,
+    18
+   ],
+   "NBA|cleveland cavaliers": [
+    -1.55,
+    20
+   ],
+   "NBA|washington wizards": [
+    -3.78,
+    20
+   ],
+   "NBA|toronto raptors": [
+    -2.32,
+    20
+   ],
+   "NBA|memphis grizzlies": [
+    4.04,
+    22
+   ],
+   "NBA|indiana pacers": [
+    1.59,
+    19
+   ],
+   "NBA|houston rockets": [
+    5.04,
+    19
+   ],
+   "NBA|denver nuggets": [
+    0.04,
+    19
+   ],
+   "NBA|phoenix suns": [
+    0.94,
+    21
+   ],
+   "NBA|san antonio spurs": [
+    6.09,
+    22
+   ],
+   "NBA|golden state warriors": [
+    -1.91,
+    19
+   ],
+   "NBA|new york knicks": [
+    1.25,
+    20
+   ],
+   "NBA|orlando magic": [
+    3.24,
+    19
+   ],
+   "NBA|portland trail blazers": [
+    1.73,
+    20
+   ],
+   "NBA|oklahoma city thunder": [
+    -1.46,
+    19
+   ],
+   "NFL|seattle seahawks": [
+    4.13,
+    14
+   ],
+   "NFL|new england patriots": [
+    1.1,
+    14
+   ],
+   "NFL|los angeles rams": [
+    1.69,
+    14
+   ],
+   "NFL|san francisco 49ers": [
+    5.98,
+    14
+   ],
+   "NFL|cincinnati bengals": [
+    2.79,
+    14
+   ],
+   "NFL|tampa bay buccaneers": [
+    -0.79,
+    14
+   ],
+   "NFL|detroit lions": [
+    2.8,
+    14
+   ],
+   "NFL|new orleans saints": [
+    -2.26,
+    14
+   ],
+   "NFL|tennessee titans": [
+    -4.15,
+    14
+   ],
+   "NFL|new york jets": [
+    -1.18,
+    14
+   ],
+   "NFL|indianapolis colts": [
+    -3.22,
+    14
+   ],
+   "NFL|baltimore ravens": [
+    -1.43,
+    14
+   ],
+   "NFL|pittsburgh steelers": [
+    0.76,
+    14
+   ],
+   "NFL|atlanta falcons": [
+    -2.96,
+    14
+   ],
+   "NFL|carolina panthers": [
+    0.64,
+    14
+   ],
+   "NFL|chicago bears": [
+    4.12,
+    14
+   ],
+   "NFL|jacksonville jaguars": [
+    5.75,
+    14
+   ],
+   "NFL|cleveland browns": [
+    -1.12,
+    14
+   ],
+   "NFL|houston texans": [
+    0.4,
+    14
+   ],
+   "NFL|buffalo bills": [
+    4.65,
+    14
+   ],
+   "NFL|las vegas raiders": [
+    -1.85,
+    14
+   ],
+   "NFL|miami dolphins": [
+    -5.71,
+    14
+   ],
+   "NFL|minnesota vikings": [
+    2.66,
+    14
+   ],
+   "NFL|green bay packers": [
+    0.47,
+    14
+   ],
+   "NFL|philadelphia eagles": [
+    -4.13,
+    14
+   ],
+   "NFL|washington commanders": [
+    -1.53,
+    14
+   ],
+   "NFL|los angeles chargers": [
+    -4.79,
+    14
+   ],
+   "NFL|arizona cardinals": [
+    -5.85,
+    14
+   ],
+   "NFL|new york giants": [
+    -0.93,
+    14
+   ],
+   "NFL|dallas cowboys": [
+    -0.57,
+    14
+   ],
+   "NFL|kansas city chiefs": [
+    4.38,
+    14
+   ],
+   "NFL|denver broncos": [
+    1.01,
+    14
+   ]
+  },
+  "vus": [
+   "basket-508762",
+   "basket-508763",
+   "basket-508764",
+   "basket-508765",
+   "basket-508766",
+   "basket-519937",
+   "nhl-445187",
+   "nhl-445188",
+   "nhl-445189",
+   "nhl-445190",
+   "nhl-445191",
+   "nhl-445192",
+   "basket-519938",
+   "nhl-445193",
+   "nhl-445194",
+   "nhl-445195",
+   "nhl-445197",
+   "nhl-445196",
+   "basket-519939"
+  ],
+  "graines": {
+   "NBA": "2026-12-23",
+   "NFL": "2026-12-23"
+  },
+  "cotes": {
+   "apif-1593376": {
+    "cotes": {
+     "vainqueur": {
+      "1": 1.91,
+      "2": 3.96,
+      "N": 3.53
+     },
+     "deuxMarquent": {
+      "oui": 1.98,
+      "non": 1.8
+     },
+     "score": {
+      "0-0": 10.95,
+      "0-1": 11.53,
+      "0-2": 24.27,
+      "0-3": 76.64,
+      "0-4": 100,
+      "0-5": 100,
+      "1-0": 7.3,
+      "1-1": 7.68,
+      "1-2": 16.18,
+      "1-3": 51.09,
+      "1-4": 100,
+      "1-5": 100,
+      "2-0": 9.73,
+      "2-1": 10.25,
+      "2-2": 21.57,
+      "2-3": 68.12,
+      "2-4": 100,
+      "2-5": 100,
+      "3-0": 19.47,
+      "3-1": 20.49,
+      "3-2": 43.14,
+      "3-3": 100,
+      "3-4": 100,
+      "3-5": 100,
+      "4-0": 51.92,
+      "4-1": 54.65,
+      "4-2": 100,
+      "4-3": 100,
+      "4-4": 100,
+      "4-5": 100,
+      "5-0": 100,
+      "5-1": 100,
+      "5-2": 100,
+      "5-3": 100,
+      "5-4": 100,
+      "5-5": 100
+     }
+    },
+    "source": "marche"
+   },
+   "basket-519954": {
+    "essai": 1798038756271
+   },
+   "basket-519952": {
+    "essai": 1798038756271
+   },
+   "apif-1660710": {
+    "cotes": {
+     "vainqueur": {
+      "1": 2.84,
+      "2": 2.3,
+      "N": 3.68
+     },
+     "deuxMarquent": {
+      "oui": 1.76,
+      "non": 2.04
+     },
+     "score": {
+      "0-0": 13.38,
+      "0-1": 9.55,
+      "0-2": 13.65,
+      "0-3": 29.25,
+      "0-4": 83.56,
+      "0-5": 100,
+      "1-0": 10.7,
+      "1-1": 7.64,
+      "1-2": 10.92,
+      "1-3": 23.4,
+      "1-4": 66.85,
+      "1-5": 100,
+      "2-0": 17.12,
+      "2-1": 12.23,
+      "2-2": 17.47,
+      "2-3": 37.44,
+      "2-4": 100,
+      "2-5": 100,
+      "3-0": 41.09,
+      "3-1": 29.35,
+      "3-2": 41.93,
+      "3-3": 89.85,
+      "3-4": 100,
+      "3-5": 100,
+      "4-0": 100,
+      "4-1": 93.92,
+      "4-2": 100,
+      "4-3": 100,
+      "4-4": 100,
+      "4-5": 100,
+      "5-0": 100,
+      "5-1": 100,
+      "5-2": 100,
+      "5-3": 100,
+      "5-4": 100,
+      "5-5": 100
+     }
+    },
+    "source": "marche"
+   },
+   "basket-519950": {
+    "essai": 1798038756271
+   },
+   "basket-519941": {
+    "essai": 1798038756271
+   },
+   "basket-519947": {
+    "essai": 1798038756271
+   },
+   "basket-519951": {
+    "essai": 1798038756271
+   }
+  }
+ }
+}
