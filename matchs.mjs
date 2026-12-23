@@ -262,7 +262,7 @@ const SOURCES = [['foot', foot, 'FOOTBALL_DATA_KEY'], ['coupes et autres champio
 const nbJours = t => { const h = +heure(t).slice(0, 2); return h >= R.sortie - R.avance || h < R.finDeSoiree ? 2 : 1; };
 export function assembler(tous, ancien, du, maintenant = Date.now(), jrs = nbJours(maintenant)) {
   const connus = new Map((ancien?.jours || []).flatMap(j => j.matchs).map(m => [m.id, m])), jours = [], vus = new Set();
-  for (let i = -2; i < jrs; i++) {
+  for (let i = -7; i < jrs; i++) {
     const date = jourPlus(du, i), dujour = tous.filter(m => soiree(m.debut) == date), l = i < 0 ? dujour.filter(m => connus.has(m.id)) : choisir(dujour.filter(m => connus.has(m.id) || (m.etat == 'prevu' && Date.parse(m.debut) > maintenant)), [...connus.keys()]);
     const matchs = l.map(m => { vus.add(m.id); const v = connus.get(m.id), fige = v && (v.source == 'marche' || Date.parse(m.debut) <= maintenant); return { ...m, cotes: fige ? v.cotes : m.cotes, source: v?.source || m.source, hype: m.hype ?? v?.hype, pourquoi: m.pourquoi ?? v?.pourquoi, heure: heure(m.debut) }; });
     // si une source est en panne, on garde ce qui était déjà publié
