@@ -1,6 +1,6 @@
 {
  "prochaineSortie": "2026-12-24T19:00:00Z",
- "misAJour": "2026-12-23T21:59:23.388Z",
+ "misAJour": "2026-12-24T03:26:45.665Z",
  "mention": "Football data provided by the Football-Data.org API",
  "jours": [
   {
@@ -172,7 +172,7 @@
      "competition": "NBA",
      "points": 28,
      "debut": "2026-12-24T00:30:00Z",
-     "etat": "prevu",
+     "etat": "fini",
      "domicile": {
       "nom": "Celtics",
       "cle": "boston celtics"
@@ -196,13 +196,16 @@
        "2:11+": 15.87
       }
      },
-     "resultat": null,
-     "source": "marche",
+     "resultat": [
+      107,
+      104
+     ],
      "hype": 48,
      "pourquoi": {
       "competition": 28,
       "clubs": 20
      },
+     "source": "marche",
      "heure": "01:30"
     },
     {
@@ -212,7 +215,7 @@
      "competition": "NBA",
      "points": 28,
      "debut": "2026-12-24T00:30:00Z",
-     "etat": "prevu",
+     "etat": "fini",
      "domicile": {
       "nom": "Nets",
       "cle": "brooklyn nets"
@@ -236,13 +239,16 @@
        "2:11+": 1.81
       }
      },
-     "resultat": null,
-     "source": "marche",
+     "resultat": [
+      90,
+      94
+     ],
      "hype": 51,
      "pourquoi": {
       "competition": 28,
       "clubs": 23
      },
+     "source": "marche",
      "heure": "01:30"
     },
     {
@@ -252,7 +258,7 @@
      "competition": "NBA",
      "points": 28,
      "debut": "2026-12-24T00:30:00Z",
-     "etat": "prevu",
+     "etat": "fini",
      "domicile": {
       "nom": "Heat",
       "cle": "miami heat"
@@ -276,13 +282,16 @@
        "2:11+": 13.01
       }
      },
-     "resultat": null,
-     "source": "marche",
+     "resultat": [
+      110,
+      143
+     ],
      "hype": 51,
      "pourquoi": {
       "competition": 28,
       "clubs": 23
      },
+     "source": "marche",
      "heure": "01:30"
     },
     {
@@ -292,7 +301,7 @@
      "competition": "NBA",
      "points": 28,
      "debut": "2026-12-24T00:30:00Z",
-     "etat": "prevu",
+     "etat": "fini",
      "domicile": {
       "nom": "76ers",
       "cle": "philadelphia 76ers"
@@ -316,13 +325,16 @@
        "2:11+": 2.72
       }
      },
-     "resultat": null,
-     "source": "marche",
+     "resultat": [
+      97,
+      124
+     ],
      "hype": 52,
      "pourquoi": {
       "competition": 28,
       "clubs": 24
      },
+     "source": "marche",
      "heure": "01:30"
     },
     {
@@ -332,7 +344,7 @@
      "competition": "NBA",
      "points": 28,
      "debut": "2026-12-24T01:00:00Z",
-     "etat": "prevu",
+     "etat": "direct",
      "domicile": {
       "nom": "Bucks",
       "cle": "milwaukee bucks"
@@ -357,12 +369,12 @@
       }
      },
      "resultat": null,
-     "source": "marche",
      "hype": 53,
      "pourquoi": {
       "competition": 28,
       "clubs": 25
      },
+     "source": "marche",
      "heure": "02:00"
     },
     {
@@ -372,7 +384,7 @@
      "competition": "NBA",
      "points": 28,
      "debut": "2026-12-24T03:00:00Z",
-     "etat": "prevu",
+     "etat": "direct",
      "domicile": {
       "nom": "Lakers",
       "cle": "los angeles lakers"
@@ -397,12 +409,12 @@
       }
      },
      "resultat": null,
-     "source": "marche",
      "hype": 63,
      "pourquoi": {
       "competition": 28,
       "clubs": 35
      },
+     "source": "marche",
      "heure": "04:00"
     },
     {
@@ -412,7 +424,7 @@
      "competition": "NBA",
      "points": 28,
      "debut": "2026-12-24T03:00:00Z",
-     "etat": "prevu",
+     "etat": "direct",
      "domicile": {
       "nom": "Kings",
       "cle": "sacramento kings"
@@ -437,12 +449,12 @@
       }
      },
      "resultat": null,
-     "source": "marche",
      "hype": 45,
      "pourquoi": {
       "competition": 28,
       "clubs": 17
      },
+     "source": "marche",
      "heure": "04:00"
     },
     {
@@ -703,16 +715,16 @@
     1
    ],
    "NBA|chicago bulls": [
-    0.86,
-    21
+    2.08,
+    22
    ],
    "NBA|philadelphia 76ers": [
-    -1.39,
-    19
+    -2.11,
+    20
    ],
    "NBA|detroit pistons": [
-    1.13,
-    21
+    0.36,
+    22
    ],
    "NBA|los angeles lakers": [
     3.25,
@@ -723,24 +735,24 @@
     20
    ],
    "NBA|utah jazz": [
-    -2.53,
-    21
+    -1.93,
+    22
    ],
    "NBA|dallas mavericks": [
     1.97,
     19
    ],
    "NBA|brooklyn nets": [
-    -3.25,
-    20
+    -3.16,
+    21
    ],
    "NBA|milwaukee bucks": [
     -6.72,
     22
    ],
    "NBA|boston celtics": [
-    6.41,
-    21
+    6.28,
+    22
    ],
    "NBA|los angeles clippers": [
     -4.69,
@@ -755,24 +767,24 @@
     19
    ],
    "NBA|miami heat": [
-    4.34,
-    20
+    3.12,
+    21
    ],
    "NBA|atlanta hawks": [
-    1.05,
-    17
-   ],
-   "NBA|charlotte hornets": [
-    -0.24,
+    1.82,
     18
    ],
+   "NBA|charlotte hornets": [
+    0.42,
+    19
+   ],
    "NBA|cleveland cavaliers": [
-    -1.55,
-    20
+    -1.14,
+    21
    ],
    "NBA|washington wizards": [
-    -3.78,
-    20
+    -4.19,
+    21
    ],
    "NBA|toronto raptors": [
     -2.32,
@@ -787,8 +799,8 @@
     19
    ],
    "NBA|houston rockets": [
-    5.04,
-    19
+    5.76,
+    20
    ],
    "NBA|denver nuggets": [
     0.04,
@@ -799,24 +811,24 @@
     21
    ],
    "NBA|san antonio spurs": [
-    6.09,
-    22
+    6,
+    23
    ],
    "NBA|golden state warriors": [
     -1.91,
     19
    ],
    "NBA|new york knicks": [
-    1.25,
-    20
+    0.65,
+    21
    ],
    "NBA|orlando magic": [
-    3.24,
-    19
+    2.58,
+    20
    ],
    "NBA|portland trail blazers": [
-    1.73,
-    20
+    1.86,
+    21
    ],
    "NBA|oklahoma city thunder": [
     -1.46,
@@ -975,7 +987,15 @@
    "basket-508768",
    "basket-508769",
    "basket-508770",
-   "basket-508771"
+   "basket-508771",
+   "basket-519940",
+   "basket-519941",
+   "basket-519942",
+   "basket-519943",
+   "basket-519944",
+   "basket-519945",
+   "basket-519946",
+   "basket-519947"
   ],
   "graines": {
    "NBA": "2026-12-23",
@@ -999,193 +1019,6 @@
     },
     "source": "marche"
    },
-   "basket-519952": {
-    "cotes": {
-     "vainqueur": {
-      "1": 1.55,
-      "2": 2.41
-     },
-     "ecart": {
-      "1:1-5": 5.65,
-      "2:1-5": 6.33,
-      "1:6-10": 6.56,
-      "2:6-10": 9.16,
-      "1:11+": 3.19,
-      "2:11+": 6.76
-     }
-    },
-    "source": "marche"
-   },
-   "basket-519950": {
-    "cotes": {
-     "vainqueur": {
-      "1": 4.19,
-      "2": 1.22
-     },
-     "ecart": {
-      "1:1-5": 8.91,
-      "2:1-5": 6.53,
-      "1:6-10": 15.64,
-      "2:6-10": 6.26,
-      "1:11+": 15.97,
-      "2:11+": 1.97
-     }
-    },
-    "source": "marche"
-   },
-   "basket-519941": {
-    "cotes": {
-     "vainqueur": {
-      "1": 3.33,
-      "2": 1.32
-     },
-     "ecart": {
-      "1:1-5": 7.62,
-      "2:1-5": 6.02,
-      "1:6-10": 12.43,
-      "2:6-10": 6.2,
-      "1:11+": 11.27,
-      "2:11+": 2.32
-     }
-    },
-    "source": "marche"
-   },
-   "basket-519947": {
-    "cotes": {
-     "vainqueur": {
-      "1": 2.78,
-      "2": 1.43
-     },
-     "ecart": {
-      "1:1-5": 6.84,
-      "2:1-5": 5.76,
-      "1:6-10": 10.46,
-      "2:6-10": 6.32,
-      "1:11+": 8.53,
-      "2:11+": 2.72
-     }
-    },
-    "source": "marche"
-   },
-   "basket-519951": {
-    "cotes": {
-     "vainqueur": {
-      "1": 1.67,
-      "2": 2.18
-     },
-     "ecart": {
-      "1:1-5": 5.65,
-      "2:1-5": 6.05,
-      "1:6-10": 6.84,
-      "2:6-10": 8.39,
-      "1:11+": 3.62,
-      "2:11+": 5.73
-     }
-    },
-    "source": "marche"
-   },
-   "basket-519944": {
-    "cotes": {
-     "vainqueur": {
-      "1": 4.89,
-      "2": 1.17
-     },
-     "ecart": {
-      "1:1-5": 9.98,
-      "2:1-5": 6.98,
-      "1:6-10": 18.32,
-      "2:6-10": 6.39,
-      "1:11+": 20.07,
-      "2:11+": 1.81
-     }
-    },
-    "source": "marche"
-   },
-   "basket-519945": {
-    "cotes": {
-     "vainqueur": {
-      "1": 1.27,
-      "2": 3.66
-     },
-     "ecart": {
-      "1:1-5": 6.2,
-      "2:1-5": 8.11,
-      "1:6-10": 6.2,
-      "2:6-10": 13.64,
-      "1:11+": 2.16,
-      "2:11+": 13.01
-     }
-    },
-    "source": "marche"
-   },
-   "basket-519943": {
-    "cotes": {
-     "vainqueur": {
-      "1": 1.22,
-      "2": 4.17
-     },
-     "ecart": {
-      "1:1-5": 6.52,
-      "2:1-5": 8.89,
-      "1:6-10": 6.25,
-      "2:6-10": 15.58,
-      "1:11+": 1.98,
-      "2:11+": 15.87
-     }
-    },
-    "source": "marche"
-   },
-   "basket-519946": {
-    "cotes": {
-     "vainqueur": {
-      "1": 1.38,
-      "2": 3
-     },
-     "ecart": {
-      "1:1-5": 5.85,
-      "2:1-5": 7.15,
-      "1:6-10": 6.25,
-      "2:6-10": 11.24,
-      "1:11+": 2.54,
-      "2:11+": 9.6
-     }
-    },
-    "source": "marche"
-   },
-   "basket-519948": {
-    "cotes": {
-     "vainqueur": {
-      "1": 1.86,
-      "2": 1.92
-     },
-     "ecart": {
-      "1:1-5": 5.74,
-      "2:1-5": 5.79,
-      "1:6-10": 7.38,
-      "2:6-10": 7.57,
-      "1:11+": 4.38,
-      "2:11+": 4.64
-     }
-    },
-    "source": "marche"
-   },
-   "basket-519953": {
-    "cotes": {
-     "vainqueur": {
-      "1": 3.16,
-      "2": 1.35
-     },
-     "ecart": {
-      "1:1-5": 7.38,
-      "2:1-5": 5.93,
-      "1:6-10": 11.82,
-      "2:6-10": 6.22,
-      "1:11+": 10.4,
-      "2:11+": 2.42
-     }
-    },
-    "source": "marche"
-   },
    "nfl-21737": {
     "cotes": {
      "vainqueur": {
@@ -1197,23 +1030,6 @@
       "2:1-7": 4.67,
       "1:8+": 8.65,
       "2:8+": 1.73
-     }
-    },
-    "source": "marche"
-   },
-   "basket-519940": {
-    "cotes": {
-     "vainqueur": {
-      "1": 1.59,
-      "2": 2.32
-     },
-     "ecart": {
-      "1:1-5": 5.64,
-      "2:1-5": 6.22,
-      "1:6-10": 6.66,
-      "2:6-10": 8.86,
-      "1:11+": 3.33,
-      "2:11+": 6.36
      }
     },
     "source": "marche"
