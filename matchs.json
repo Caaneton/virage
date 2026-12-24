@@ -1,6 +1,6 @@
 {
  "prochaineSortie": "2026-12-24T19:00:00Z",
- "misAJour": "2026-12-24T03:26:45.665Z",
+ "misAJour": "2026-12-24T12:36:07.452Z",
  "mention": "Football data provided by the Football-Data.org API",
  "jours": [
   {
@@ -77,13 +77,13 @@
       1,
       3
      ],
+     "source": "marche",
      "hype": 48,
      "pourquoi": {
       "competition": 25,
       "clubs": 13,
       "enjeu": 10
      },
-     "source": "marche",
      "heure": "17:00"
     },
     {
@@ -156,13 +156,13 @@
       1,
       1
      ],
+     "source": "marche",
      "hype": 61,
      "pourquoi": {
       "competition": 18,
       "clubs": 18,
       "rivalite": 25
      },
-     "source": "marche",
      "heure": "19:00"
     },
     {
@@ -200,12 +200,12 @@
       107,
       104
      ],
+     "source": "marche",
      "hype": 48,
      "pourquoi": {
       "competition": 28,
       "clubs": 20
      },
-     "source": "marche",
      "heure": "01:30"
     },
     {
@@ -243,12 +243,12 @@
       90,
       94
      ],
+     "source": "marche",
      "hype": 51,
      "pourquoi": {
       "competition": 28,
       "clubs": 23
      },
-     "source": "marche",
      "heure": "01:30"
     },
     {
@@ -286,12 +286,12 @@
       110,
       143
      ],
+     "source": "marche",
      "hype": 51,
      "pourquoi": {
       "competition": 28,
       "clubs": 23
      },
-     "source": "marche",
      "heure": "01:30"
     },
     {
@@ -329,12 +329,12 @@
       97,
       124
      ],
+     "source": "marche",
      "hype": 52,
      "pourquoi": {
       "competition": 28,
       "clubs": 24
      },
-     "source": "marche",
      "heure": "01:30"
     },
     {
@@ -344,7 +344,7 @@
      "competition": "NBA",
      "points": 28,
      "debut": "2026-12-24T01:00:00Z",
-     "etat": "direct",
+     "etat": "fini",
      "domicile": {
       "nom": "Bucks",
       "cle": "milwaukee bucks"
@@ -368,13 +368,16 @@
        "2:11+": 1.97
       }
      },
-     "resultat": null,
+     "resultat": [
+      96,
+      104
+     ],
+     "source": "marche",
      "hype": 53,
      "pourquoi": {
       "competition": 28,
       "clubs": 25
      },
-     "source": "marche",
      "heure": "02:00"
     },
     {
@@ -384,7 +387,7 @@
      "competition": "NBA",
      "points": 28,
      "debut": "2026-12-24T03:00:00Z",
-     "etat": "direct",
+     "etat": "fini",
      "domicile": {
       "nom": "Lakers",
       "cle": "los angeles lakers"
@@ -408,13 +411,16 @@
        "2:11+": 6.76
       }
      },
-     "resultat": null,
+     "resultat": [
+      110,
+      132
+     ],
+     "source": "marche",
      "hype": 63,
      "pourquoi": {
       "competition": 28,
       "clubs": 35
      },
-     "source": "marche",
      "heure": "04:00"
     },
     {
@@ -424,7 +430,7 @@
      "competition": "NBA",
      "points": 28,
      "debut": "2026-12-24T03:00:00Z",
-     "etat": "direct",
+     "etat": "fini",
      "domicile": {
       "nom": "Kings",
       "cle": "sacramento kings"
@@ -448,13 +454,16 @@
        "2:11+": 2.42
       }
      },
-     "resultat": null,
+     "resultat": [
+      111,
+      117
+     ],
+     "source": "marche",
      "hype": 45,
      "pourquoi": {
       "competition": 28,
       "clubs": 17
      },
-     "source": "marche",
      "heure": "04:00"
     },
     {
@@ -464,7 +473,7 @@
      "competition": "NBA",
      "points": 28,
      "debut": "2026-12-24T03:30:00Z",
-     "etat": "prevu",
+     "etat": "fini",
      "domicile": {
       "nom": "Clippers",
       "cle": "los angeles clippers"
@@ -488,7 +497,10 @@
        "2:11+": 3.02
       }
      },
-     "resultat": null,
+     "resultat": [
+      114,
+      109
+     ],
      "source": "marche",
      "hype": 57,
      "pourquoi": {
@@ -727,44 +739,44 @@
     22
    ],
    "NBA|los angeles lakers": [
-    3.25,
-    19
+    2.38,
+    20
    ],
    "NBA|minnesota timberwolves": [
-    3.59,
-    20
+    3.6,
+    21
    ],
    "NBA|utah jazz": [
     -1.93,
     22
    ],
    "NBA|dallas mavericks": [
-    1.97,
-    19
+    1.95,
+    20
    ],
    "NBA|brooklyn nets": [
     -3.16,
     21
    ],
    "NBA|milwaukee bucks": [
-    -6.72,
-    22
+    -6.73,
+    23
    ],
    "NBA|boston celtics": [
     6.28,
     22
    ],
    "NBA|los angeles clippers": [
-    -4.69,
-    20
+    -4.53,
+    21
    ],
    "NBA|new orleans pelicans": [
-    -7.66,
-    22
+    -7.86,
+    23
    ],
    "NBA|sacramento kings": [
-    -7.31,
-    19
+    -7.29,
+    20
    ],
    "NBA|miami heat": [
     3.12,
@@ -787,36 +799,36 @@
     21
    ],
    "NBA|toronto raptors": [
-    -2.32,
-    20
+    -3.2,
+    21
    ],
    "NBA|memphis grizzlies": [
-    4.04,
-    22
+    4.92,
+    23
    ],
    "NBA|indiana pacers": [
-    1.59,
-    19
+    2.55,
+    20
    ],
    "NBA|houston rockets": [
     5.76,
     20
    ],
    "NBA|denver nuggets": [
-    0.04,
-    19
+    0.91,
+    20
    ],
    "NBA|phoenix suns": [
-    0.94,
-    21
+    -0.02,
+    22
    ],
    "NBA|san antonio spurs": [
     6,
     23
    ],
    "NBA|golden state warriors": [
-    -1.91,
-    19
+    -2.07,
+    20
    ],
    "NBA|new york knicks": [
     0.65,
@@ -831,8 +843,8 @@
     21
    ],
    "NBA|oklahoma city thunder": [
-    -1.46,
-    19
+    -1.26,
+    20
    ],
    "NFL|seattle seahawks": [
     4.13,
@@ -995,30 +1007,20 @@
    "basket-519944",
    "basket-519945",
    "basket-519946",
-   "basket-519947"
+   "basket-519947",
+   "basket-519948",
+   "basket-519949",
+   "basket-519950",
+   "basket-519951",
+   "basket-519952",
+   "basket-519953",
+   "basket-519954"
   ],
   "graines": {
    "NBA": "2026-12-23",
    "NFL": "2026-12-23"
   },
   "cotes": {
-   "basket-519954": {
-    "cotes": {
-     "vainqueur": {
-      "1": 2.52,
-      "2": 1.51
-     },
-     "ecart": {
-      "1:1-5": 6.48,
-      "2:1-5": 5.68,
-      "1:6-10": 9.55,
-      "2:6-10": 6.47,
-      "1:11+": 7.29,
-      "2:11+": 3.02
-     }
-    },
-    "source": "marche"
-   },
    "nfl-21737": {
     "cotes": {
      "vainqueur": {
