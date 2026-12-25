@@ -1,6 +1,6 @@
 {
  "prochaineSortie": "2026-12-25T19:00:00Z",
- "misAJour": "2026-12-25T10:46:54.150Z",
+ "misAJour": "2026-12-25T17:50:27.304Z",
  "mention": "Football data provided by the Football-Data.org API",
  "jours": [
   {
@@ -569,7 +569,7 @@
      "competition": "NBA",
      "points": 28,
      "debut": "2026-12-25T17:00:00Z",
-     "etat": "prevu",
+     "etat": "direct",
      "domicile": {
       "nom": "Knicks",
       "cle": "new york knicks"
@@ -594,12 +594,12 @@
       }
      },
      "resultat": null,
-     "source": "marche",
      "hype": 65,
      "pourquoi": {
       "competition": 28,
       "clubs": 37
      },
+     "source": "marche",
      "heure": "18:00"
     },
     {
@@ -1442,23 +1442,6 @@
       "2:1-7": 5.55,
       "1:8+": 2.08,
       "2:8+": 5.92
-     }
-    },
-    "source": "marche"
-   },
-   "basket-519955": {
-    "cotes": {
-     "vainqueur": {
-      "1": 2.56,
-      "2": 1.5
-     },
-     "ecart": {
-      "1:1-5": 6.53,
-      "2:1-5": 5.69,
-      "1:6-10": 9.67,
-      "2:6-10": 6.44,
-      "1:11+": 7.46,
-      "2:11+": 2.97
      }
     },
     "source": "marche"
