@@ -1,6 +1,6 @@
 {
  "prochaineSortie": "2026-12-25T19:00:00Z",
- "misAJour": "2026-12-25T01:26:43.669Z",
+ "misAJour": "2026-12-25T10:46:54.150Z",
  "mention": "Football data provided by the Football-Data.org API",
  "jours": [
   {
@@ -522,7 +522,7 @@
      "competition": "NFL",
      "points": 34,
      "debut": "2026-12-25T01:15:00Z",
-     "etat": "direct",
+     "etat": "fini",
      "domicile": {
       "nom": "Eagles",
       "cle": "philadelphia eagles"
@@ -544,13 +544,16 @@
        "2:8+": 1.73
       }
      },
-     "resultat": null,
+     "resultat": [
+      13,
+      17
+     ],
+     "source": "marche",
      "hype": 52,
      "pourquoi": {
       "competition": 34,
       "clubs": 18
      },
-     "source": "marche",
      "heure": "02:15"
     }
    ]
@@ -1241,8 +1244,8 @@
     14
    ],
    "NFL|houston texans": [
-    0.4,
-    14
+    0.44,
+    15
    ],
    "NFL|buffalo bills": [
     4.65,
@@ -1265,8 +1268,8 @@
     14
    ],
    "NFL|philadelphia eagles": [
-    -4.13,
-    14
+    -4.17,
+    15
    ],
    "NFL|washington commanders": [
     -1.53,
@@ -1356,7 +1359,8 @@
    "basket-519951",
    "basket-519952",
    "basket-519953",
-   "basket-519954"
+   "basket-519954",
+   "nfl-21737"
   ],
   "graines": {
    "NBA": "2026-12-23",
