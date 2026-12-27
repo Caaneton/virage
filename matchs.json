@@ -1,6 +1,6 @@
 {
  "prochaineSortie": "2026-12-27T19:00:00Z",
- "misAJour": "2026-12-26T20:58:11.113Z",
+ "misAJour": "2026-12-27T00:55:59.679Z",
  "mention": "Football data provided by the Football-Data.org API",
  "jours": [
   {
@@ -1367,7 +1367,7 @@
      "competition": "Premier League",
      "points": 35,
      "debut": "2026-12-26T20:00:00Z",
-     "etat": "direct",
+     "etat": "fini",
      "domicile": {
       "nom": "Newcastle",
       "cle": "newcastle united fc"
@@ -1426,7 +1426,10 @@
        "5-5": 100
       }
      },
-     "resultat": null,
+     "resultat": [
+      1,
+      2
+     ],
      "hype": 72,
      "pourquoi": {
       "competition": 35,
