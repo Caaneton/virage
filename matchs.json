@@ -1,6 +1,6 @@
 {
  "prochaineSortie": "2026-12-28T19:00:00Z",
- "misAJour": "2026-12-28T02:55:21.048Z",
+ "misAJour": "2026-12-28T11:50:03.580Z",
  "mention": "Football data provided by the Football-Data.org API",
  "jours": [
   {
@@ -973,83 +973,6 @@
      "heure": "13:30"
     },
     {
-     "id": "foot-560708",
-     "sport": "foot",
-     "code": "PL",
-     "competition": "Premier League",
-     "points": 35,
-     "debut": "2026-12-26T15:00:00Z",
-     "etat": "fini",
-     "domicile": {
-      "nom": "Fulham",
-      "cle": "fulham fc"
-     },
-     "exterieur": {
-      "nom": "Brighton Hove",
-      "cle": "brighton & hove albion fc"
-     },
-     "enjeu": false,
-     "cotes": {
-      "vainqueur": {
-       "1": 5.74,
-       "2": 1.59,
-       "N": 3.94
-      },
-      "deuxMarquent": {
-       "oui": 2.21,
-       "non": 1.65
-      },
-      "score": {
-       "0-0": 10.67,
-       "0-1": 6.37,
-       "0-2": 7.6,
-       "0-3": 13.62,
-       "0-4": 32.51,
-       "0-5": 97.04,
-       "1-0": 14.25,
-       "1-1": 8.51,
-       "1-2": 10.16,
-       "1-3": 18.19,
-       "1-4": 43.43,
-       "1-5": 100,
-       "2-0": 38.07,
-       "2-1": 22.73,
-       "2-2": 27.13,
-       "2-3": 48.59,
-       "2-4": 100,
-       "2-5": 100,
-       "3-0": 100,
-       "3-1": 91.07,
-       "3-2": 100,
-       "3-3": 100,
-       "3-4": 100,
-       "3-5": 100,
-       "4-0": 100,
-       "4-1": 100,
-       "4-2": 100,
-       "4-3": 100,
-       "4-4": 100,
-       "4-5": 100,
-       "5-0": 100,
-       "5-1": 100,
-       "5-2": 100,
-       "5-3": 100,
-       "5-4": 100,
-       "5-5": 100
-      }
-     },
-     "resultat": [
-      0,
-      4
-     ],
-     "hype": 41,
-     "pourquoi": {
-      "competition": 35,
-      "clubs": 6
-     },
-     "heure": "16:00"
-    },
-    {
      "id": "foot-560709",
      "sport": "foot",
      "code": "PL",
@@ -1274,6 +1197,83 @@
      "resultat": [
       0,
       0
+     ],
+     "hype": 41,
+     "pourquoi": {
+      "competition": 35,
+      "clubs": 6
+     },
+     "heure": "16:00"
+    },
+    {
+     "id": "foot-560708",
+     "sport": "foot",
+     "code": "PL",
+     "competition": "Premier League",
+     "points": 35,
+     "debut": "2026-12-26T15:00:00Z",
+     "etat": "fini",
+     "domicile": {
+      "nom": "Fulham",
+      "cle": "fulham fc"
+     },
+     "exterieur": {
+      "nom": "Brighton Hove",
+      "cle": "brighton & hove albion fc"
+     },
+     "enjeu": false,
+     "cotes": {
+      "vainqueur": {
+       "1": 5.74,
+       "2": 1.59,
+       "N": 3.94
+      },
+      "deuxMarquent": {
+       "oui": 2.21,
+       "non": 1.65
+      },
+      "score": {
+       "0-0": 10.67,
+       "0-1": 6.37,
+       "0-2": 7.6,
+       "0-3": 13.62,
+       "0-4": 32.51,
+       "0-5": 97.04,
+       "1-0": 14.25,
+       "1-1": 8.51,
+       "1-2": 10.16,
+       "1-3": 18.19,
+       "1-4": 43.43,
+       "1-5": 100,
+       "2-0": 38.07,
+       "2-1": 22.73,
+       "2-2": 27.13,
+       "2-3": 48.59,
+       "2-4": 100,
+       "2-5": 100,
+       "3-0": 100,
+       "3-1": 91.07,
+       "3-2": 100,
+       "3-3": 100,
+       "3-4": 100,
+       "3-5": 100,
+       "4-0": 100,
+       "4-1": 100,
+       "4-2": 100,
+       "4-3": 100,
+       "4-4": 100,
+       "4-5": 100,
+       "5-0": 100,
+       "5-1": 100,
+       "5-2": 100,
+       "5-3": 100,
+       "5-4": 100,
+       "5-5": 100
+      }
+     },
+     "resultat": [
+      0,
+      4
      ],
      "hype": 41,
      "pourquoi": {
@@ -1606,7 +1606,7 @@
      "competition": "Premier League",
      "points": 35,
      "debut": "2026-12-27T14:00:00Z",
-     "etat": "prevu",
+     "etat": "fini",
      "domicile": {
       "nom": "Coventry City",
       "cle": "coventry city fc"
@@ -1665,7 +1665,10 @@
        "5-5": 100
       }
      },
-     "resultat": null,
+     "resultat": [
+      1,
+      3
+     ],
      "hype": 54,
      "pourquoi": {
       "competition": 35,
@@ -1680,7 +1683,7 @@
      "competition": "Premier League",
      "points": 35,
      "debut": "2026-12-27T16:30:00Z",
-     "etat": "prevu",
+     "etat": "fini",
      "domicile": {
       "nom": "Man United",
       "cle": "manchester united fc"
@@ -1739,7 +1742,10 @@
        "5-5": 100
       }
      },
-     "resultat": null,
+     "resultat": [
+      2,
+      0
+     ],
      "hype": 65,
      "pourquoi": {
       "competition": 35,
@@ -1755,7 +1761,7 @@
      "competition": "Premier League",
      "points": 35,
      "debut": "2026-12-27T19:00:00Z",
-     "etat": "prevu",
+     "etat": "fini",
      "domicile": {
       "nom": "Crystal Palace",
       "cle": "crystal palace fc"
@@ -1814,7 +1820,10 @@
        "5-5": 100
       }
      },
-     "resultat": null,
+     "resultat": [
+      1,
+      1
+     ],
      "hype": 55,
      "pourquoi": {
       "competition": 35,
